@@ -1196,3 +1196,39 @@ html:not(.js) .drum b:not(.on) { display: none; }
 /* The hero's promise, highlighted: a soft blue-to-green marker under the words. */
 .lede .promise { color: var(--ink); font-weight: 600; padding: .05em .2em; margin: 0 -.05em; border-radius: .3em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
   background: linear-gradient(90deg, color-mix(in srgb, var(--mac) 16%, transparent), color-mix(in srgb, var(--phone-fill) 22%, transparent)); }
+
+/* ---------- What's new strip (home page, above the nav). One line on wide screens; it wraps on phones.
+   The text lives in index.html (.whatsnew-text). It scrolls away; the nav stays sticky. ---------- */
+.whatsnew { display: block; padding-top: env(safe-area-inset-top, 0px); background: color-mix(in srgb, var(--mac) 9%, var(--surface)); border-bottom: 1px solid color-mix(in srgb, var(--mac) 18%, var(--line)); color: var(--ink); text-decoration: none; font-size: .88rem; font-weight: 500; line-height: 1.4; text-align: center; }
+.whatsnew .wrap { display: block; padding-block: .5rem; }
+.whatsnew-text { text-wrap: balance; }
+.whatsnew-text::after { content: " →"; color: var(--mac); font-weight: 600; white-space: nowrap; }
+.whatsnew:hover .whatsnew-text { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--mac) 45%, transparent); text-underline-offset: .2em; }
+@media (max-width: 560px) { .whatsnew { font-size: .8rem; } .whatsnew .wrap { padding-block: .45rem; } }
+
+/* ---------- Press kit (press.html) ---------- */
+.press { max-width: 52rem; padding-block: 1rem 3rem; display: grid; gap: 2.6rem; }
+.press > section { display: grid; gap: 1rem; min-width: 0; }
+.press h2 { font-size: 1.3rem; letter-spacing: -.02em; }
+.press h3 { font-size: 1rem; margin-top: .4rem; }
+.press p, .press li, .press dd { color: var(--muted); }
+.press p { margin: 0; max-width: 42em; }
+.press a { color: var(--mac); }
+.press ul { margin: 0; padding-left: 1.2em; display: grid; gap: .35rem; }
+.press .cols { columns: 2; column-gap: 2.4rem; display: block; }
+.press .cols li { break-inside: avoid; margin-bottom: .35rem; }
+.press-facts { margin: 0; display: grid; grid-template-columns: 11rem minmax(0, 1fr); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
+.press-facts dt, .press-facts dd { margin: 0; padding: .75rem 1.1rem; border-top: 1px solid var(--line); }
+.press-facts dt { font-weight: 600; color: var(--ink); }
+.press-facts dt:first-of-type, .press-facts dt:first-of-type + dd { border-top: 0; }
+.press-assets { list-style: none; padding: 0 !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem !important; }
+.press-assets li { display: grid; gap: .5rem; align-content: start; font-size: .9rem; }
+.press-assets img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: var(--sunk); border: 1px solid var(--line); border-radius: 12px; }
+.press-assets b { color: var(--ink); font-weight: 600; }
+.press-dl { justify-self: start; }
+@media (max-width: 700px) {
+  .press .cols { columns: 1; }
+  .press-facts { grid-template-columns: minmax(0, 1fr); }
+  .press-facts dd { border-top: 0; padding-top: 0; }
+  .press-assets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
