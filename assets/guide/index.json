@@ -100,6 +100,36 @@
   "poster": "/assets/guide/paste-in-finder.jpg"
  },
  {
+  "id": "recent-open",
+  "title": "Tap to open what arrived",
+  "line": "The phone's Recent list shows a picture for photos and videos. Tap a row to open the file.",
+  "voice": "On your phone, Recent shows a picture for every photo and video. Tap one, and it opens.",
+  "group": "Moving files",
+  "duration": 7.1,
+  "mp4": "/assets/guide/recent-open.mp4",
+  "poster": "/assets/guide/recent-open.jpg"
+ },
+ {
+  "id": "moving-now",
+  "title": "See what's moving. Stop any time.",
+  "line": "What's being copied and how fast, with a Stop button on the phone and on the Mac.",
+  "voice": "You can always see what's moving, and how fast. Stop it any time, from your phone or your Mac.",
+  "group": "Moving files",
+  "duration": 7,
+  "mp4": "/assets/guide/moving-now.mp4",
+  "poster": "/assets/guide/moving-now.jpg"
+ },
+ {
+  "id": "asks-first",
+  "title": "Asks before receiving",
+  "line": "Files shared while your Mac wasn't connected wait for you. Your Mac asks first: Receive, Not Now or Decline.",
+  "voice": "Shared files while your Mac was away? When it's back, your Mac asks first, before anything comes over.",
+  "group": "Moving files",
+  "duration": 7.5,
+  "mp4": "/assets/guide/asks-first.mp4",
+  "poster": "/assets/guide/asks-first.jpg"
+ },
+ {
   "id": "backup-new",
   "title": "Back up only what's new",
   "line": "Photos, videos, documents, music, apps, any file: you pick the kinds and folders. One click brings over what's new.",
@@ -228,6 +258,46 @@
   "duration": 9.2,
   "mp4": "/assets/guide/cable.mp4",
   "poster": "/assets/guide/cable.jpg"
+ },
+ {
+  "id": "battery",
+  "title": "Phone battery on your Mac",
+  "line": "Your phone's battery level shows in the TwoPort menu on your Mac.",
+  "voice": "Your phone's battery is right there, in the TwoPort menu on your Mac.",
+  "group": "More than files",
+  "duration": 5.4,
+  "mp4": "/assets/guide/battery.mp4",
+  "poster": "/assets/guide/battery.jpg"
+ },
+ {
+  "id": "ring-phone",
+  "title": "Ring your phone",
+  "line": "Can't find it? Ring Phone in the TwoPort menu makes it ring for 30 seconds, even on silent.",
+  "voice": "Can't find your phone? Click Ring Phone, and it rings for thirty seconds, even on silent.",
+  "group": "More than files",
+  "duration": 6.8,
+  "mp4": "/assets/guide/ring-phone.mp4",
+  "poster": "/assets/guide/ring-phone.jpg"
+ },
+ {
+  "id": "link-to-phone",
+  "title": "Open a link on your phone",
+  "line": "Copy a web link on your Mac, then choose Open Link on Phone in the TwoPort menu.",
+  "voice": "Copy a web link on your Mac, and TwoPort offers to open it on your phone.",
+  "group": "More than files",
+  "duration": 5.8,
+  "mp4": "/assets/guide/link-to-phone.mp4",
+  "poster": "/assets/guide/link-to-phone.jpg"
+ },
+ {
+  "id": "link-to-mac",
+  "title": "Open a link on your Mac",
+  "line": "On your phone, tap Share, then Open on Mac. It opens in your Mac's browser.",
+  "voice": "And the other way. On your phone, tap Share, then Open on Mac. It opens in your Mac's browser.",
+  "group": "More than files",
+  "duration": 7.5,
+  "mp4": "/assets/guide/link-to-mac.mp4",
+  "poster": "/assets/guide/link-to-mac.jpg"
  },
  {
   "id": "quick-send",
