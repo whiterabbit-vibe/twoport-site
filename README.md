@@ -11,7 +11,7 @@ Live at **https://twoport.app**, served by GitHub Pages from the public repo `wh
 
 ## Before it goes live
 
-- **Download and checkout.** The pages collect the waitlist until launch. The launch version (branch `launch-site`) has the Mac download and Google Play buttons and turns on the $29 checkout in `buy.html` (`PRODUCT`); the Mac app's Buy button opens twoport.app/buy, and Dodo returns buyers to `thanks.html` with their key.
+- **Download and checkout.** The pages collect the waitlist until launch. The launch version (branch `launch-site`) has the Mac download and Google Play buttons and turns on the $11 checkout in `buy.html` (`PRODUCT`); the Mac app's Buy button opens twoport.app/buy, and Dodo returns buyers to `thanks.html` with their key.
 - **Google Play.** `android.html` (twoport.app/android) says "on its way" until `LIVE = true`; the Mac app's first-run pairing and `pair.html` link there. Switch it on the day the Play listing is public.
 - **Social preview.** The home page has a 1200×630 card (`assets/og.png`); the other pages use the app icon.
 

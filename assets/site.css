@@ -738,7 +738,7 @@ footer { border-top: 1px solid var(--line); padding-block: 2rem 2.6rem; color: v
   .legend { justify-content: center; order: 3; }
 }
 
-/* Pricing: $29 is the price; the founder offer sits under it. */
+/* Pricing: $11 is the price; the founder offer sits under it. */
 .founder { display: flex; align-items: center; gap: .9rem; margin-top: -.3rem; padding: .75rem 1rem; border-radius: 14px; background: var(--phone-soft); }
 .founder b { font-size: 1.9rem; font-weight: 600; letter-spacing: -.04em; color: var(--phone); line-height: 1; }
 .founder span { font-size: .9rem; line-height: 1.4; color: var(--ink); }
