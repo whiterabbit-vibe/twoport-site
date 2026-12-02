@@ -535,6 +535,59 @@
     if (n > 1 && head) head.appendChild(document.createElement('small')).textContent = n + ' features →';
   });
 
+  // ---- Every feature at a glance (2026-12-02): a cloud of names beside the demo on wide
+  // screens, two gliding rows under it on narrower ones (site.css decides which shows). Built
+  // from the clip cards, so a new card joins by itself; a name jumps to its card.
+  var fcards = Array.prototype.slice.call(document.querySelectorAll('.fclip[data-clip]'));
+  var fcloud = document.querySelector('.fcloud'), fband = document.querySelector('.fband');
+  if (fcards.length && (fcloud || fband)) {
+    var feats = fcards.map(function (c) {
+      var g = c.closest('.fclip-group'), ico = g && g.querySelector('.fclip-head .ico');
+      return { id: c.dataset.clip, title: c.querySelector('figcaption b').textContent, green: !!(ico && ico.classList.contains('green')) };
+    });
+    var pill = function (f, i, side) {
+      var a = document.createElement('a');
+      a.className = 'fpill' + (f.green ? ' green' : '');
+      a.href = '#features';
+      a.tabIndex = -1;
+      a.dataset.go = f.id;
+      a.appendChild(document.createElement('i'));
+      a.appendChild(document.createTextNode(f.title));
+      if (side) { // each name drifts at its own pace, a little in or out from the stage
+        var r = (i * 37) % 11;
+        a.style.setProperty('--d', (7 + r * 0.55) + 's');
+        a.style.setProperty('--delay', (-r * 0.9) + 's');
+        a.style.setProperty('--m', (((i * 53) % 5) * 10) + 'px');
+        a.style.setProperty('--o', (0.7 + ((i * 29) % 4) * 0.1).toFixed(2));
+      }
+      return a;
+    };
+    var half = Math.ceil(feats.length / 2);
+    if (fcloud) {
+      var sl = fcloud.querySelector('.l'), sr = fcloud.querySelector('.r');
+      feats.forEach(function (f, i) { (i < half ? sl : sr).appendChild(pill(f, i, i < half ? -1 : 1)); });
+    }
+    if (fband) {
+      var rows = fband.querySelectorAll('.fband-row');
+      [feats.slice(0, half), feats.slice(half)].forEach(function (list, k) {
+        var row = rows[k]; if (!row) return;
+        // Twice over, so the row can loop without a seam (once when motion is reduced: it scrolls).
+        (reduced ? [0] : [0, 1]).forEach(function () { list.forEach(function (f, i) { row.appendChild(pill(f, i)); }); });
+        row.style.setProperty('--d', (list.length * 4.5) + 's');
+      });
+    }
+    document.querySelectorAll('[data-fcount]').forEach(function (el) { el.textContent = feats.length; });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('[data-go]');
+      if (!a) return;
+      var card = document.querySelector('.fclip[data-clip="' + a.dataset.go + '"]');
+      if (!card) return;
+      e.preventDefault();
+      card.scrollIntoView({ block: 'center', inline: 'center', behavior: reduced ? 'auto' : 'smooth' });
+      card.classList.remove('is-hit'); void card.offsetWidth; card.classList.add('is-hit');
+    });
+  }
+
   // ---- Everything TwoPort does: the count comes from the list itself, and
   // one button opens or closes every detail.
   var fgrid = document.getElementById('fgrid');

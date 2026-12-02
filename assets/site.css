@@ -1232,3 +1232,39 @@ html:not(.js) .drum b:not(.on) { display: none; }
   .press-facts dd { border-top: 0; padding-top: 0; }
   .press-assets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- Every feature at a glance (2026-12-02): on wide screens the names float in the
+   space beside the demo; narrower, two rows glide under it in opposite directions (paused while
+   touched). Built from the clip cards by site.js; a name jumps to its card. ---------- */
+.stage-wrap { overflow-x: clip; }
+.stage-col { position: relative; }
+.fcloud { display: none; }
+.fcloud-side { position: absolute; top: -4.6rem; bottom: .5rem; width: min(17rem, calc((100vw - 100%) / 2 - 4.25rem)); display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; }
+.fcloud-side.l { right: calc(100% + 1.4rem); align-items: flex-end; }
+.fcloud-side.r { left: calc(100% + 1.4rem); align-items: flex-start; }
+.fpill { pointer-events: auto; display: inline-flex; align-items: center; gap: .45em; max-width: 100%; padding: .32em .72em; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-size: .76rem; font-weight: 550; line-height: 1.15; letter-spacing: -.005em; text-decoration: none; box-shadow: 0 1px 2px rgba(11, 18, 32, .05); opacity: var(--o, 1); animation: fdrift var(--d, 9s) ease-in-out var(--delay, 0s) infinite alternate; transition: border-color .2s, box-shadow .2s, opacity .2s; }
+.fcloud-side.l .fpill { margin-right: var(--m, 0px); max-width: calc(100% - var(--m, 0px)); --dx: 5px; }
+.fcloud-side.r .fpill { margin-left: var(--m, 0px); max-width: calc(100% - var(--m, 0px)); --dx: -5px; }
+.fpill i { width: .5em; height: .5em; border-radius: 50%; background: var(--mac); flex: none; }
+.fpill.green i { background: var(--phone-fill); }
+.fpill:hover { opacity: 1; border-color: color-mix(in srgb, var(--mac) 55%, var(--line)); box-shadow: var(--shadow); animation-play-state: paused; }
+@keyframes fdrift { from { transform: translate(0, -7px); } to { transform: translate(var(--dx, 0px), 7px); } }
+
+.fband-wrap { width: 100%; display: grid; gap: .55rem; margin-top: .4rem; }
+.fband-label { margin: 0; text-align: center; font-size: .82rem; color: var(--muted); }
+.fband { display: grid; gap: .5rem; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.fband-row { display: flex; width: max-content; animation: fslide var(--d, 80s) linear infinite; }
+.fband-row.rev { animation-direction: reverse; }
+.fband:hover .fband-row, .fband:active .fband-row { animation-play-state: paused; }
+.fband .fpill { margin-right: .5rem; font-size: .86rem; white-space: nowrap; opacity: 1; transform: none; animation: none; }
+@keyframes fslide { to { transform: translateX(-50%); } }
+@media (min-width: 1440px) { .fcloud { display: block; } .fband-wrap { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .fpill { animation: none; }
+  .fband-row { animation: none; }
+  .fband { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+}
+
+/* The card a name jumped to says so. */
+.fclip.is-hit { animation: fhit 2s var(--ease); }
+@keyframes fhit { 0%, 45% { box-shadow: 0 0 0 3px var(--mac), var(--shadow); } 100% { box-shadow: 0 0 0 0 transparent; } }
