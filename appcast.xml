@@ -3,6 +3,15 @@
     <channel>
         <title>TwoPort</title>
         <item>
+            <title>1.0.14</title>
+            <pubDate>Sat, 05 Dec 2026 23:56:35 +0530</pubDate>
+            <link>https://twoport.app</link>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort-1.0.14.dmg" length="5478559" type="application/octet-stream" sparkle:edSignature="tBwaaWJ+VvOeiPpM1We6vvjQLfEVX8Im17ezppUi+BCxvUXyp7SobFafjxP0PcAm5KFMuwUOew2jkraAYthfCQ=="/>
+        </item>
+        <item>
             <title>1.0.13</title>
             <pubDate>Wed, 02 Dec 2026 23:03:59 +0530</pubDate>
             <link>https://twoport.app</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort-1.0.12.dmg" length="5567082" type="application/octet-stream" sparkle:edSignature="25hOgNU/Kn795ewVNCJzwfxXg+s7JskH02j7ETlV5O6qd+AQqe1f3icbxW2Ww44q7E79fd2rFct+LXgX/WW+Bg=="/>
-        </item>
-        <item>
-            <title>1.0.11</title>
-            <pubDate>Fri, 13 Nov 2026 00:16:54 +0530</pubDate>
-            <link>https://twoport.app</link>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort-1.0.11.dmg" length="5451420" type="application/octet-stream" sparkle:edSignature="VriH0Kxr6OPr3rPKwkPwMPQDu4E18IVk728TkSW94XGcO3uPZOw7f/LCKV7JfL+aegajH7UWtLFdudG8nVRtBg=="/>
         </item>
     </channel>
 </rss>
