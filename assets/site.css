@@ -1268,3 +1268,8 @@ html:not(.js) .drum b:not(.on) { display: none; }
 /* The card a name jumped to says so. */
 .fclip.is-hit { animation: fhit 2s var(--ease); }
 @keyframes fhit { 0%, 45% { box-shadow: 0 0 0 3px var(--mac), var(--shadow); } 100% { box-shadow: 0 0 0 0 transparent; } }
+.get-apps { display: grid; gap: 1.4rem; align-content: start; padding-left: clamp(0rem, 4vw, 3rem); border-left: 1px solid var(--line); }
+.get-apps h3 { font-size: 1.15rem; letter-spacing: -.015em; }
+.get-apps .fine { margin-top: .55rem; }
+.buy-info .cta-row { margin-top: .2rem; justify-content: flex-start; }
+@media (max-width: 860px) { .get-apps { padding: 1.6rem 0 0; border-left: 0; border-top: 1px solid var(--line); } }

@@ -14,9 +14,8 @@
      twoport.app/thanks with the key. Anything else in the address (e.g.
      ?email=… from a launch email) is passed on to the checkout. -->
 <script>
-  // Live: pdt_0NpNVgDzJ6oGmlAXGcAbG. Goes in PRODUCT on launch day, with the
-  // release DMG (whose app accepts live keys); until then /buy says "soon".
-  var PRODUCT = "";
+  // Live "TwoPort for Mac". Empty = not on sale: /buy says "soon".
+  var PRODUCT = "pdt_0NpNVgDzJ6oGmlAXGcAbG";
   var TEST_PRODUCT = "pdt_0NpNV3YjWl3tXCnGPa3Ub";
   (function () {
     var q = new URLSearchParams(location.search);
@@ -48,7 +47,7 @@
       <a href="./#pricing">Pricing</a>
       <a href="./#faq">Questions</a>
     </nav>
-    <a class="btn btn-primary" href="./#early-access">Get early access</a>
+    <a class="btn btn-primary" href="./#download">Download</a>
   </div>
 </header>
 
@@ -70,7 +69,7 @@
   <section class="wrap">
     <div class="closing">
       <h2>From your <span class="phone-word">phone</span> to your <span class="mac-word">Mac</span>, and back.</h2>
-      <div class="cta-row"><a class="btn btn-primary" href="./#early-access">Tell me when it opens</a></div>
+      <div class="cta-row"><a class="btn btn-primary" href="./#download">Download TwoPort</a></div>
     </div>
   </section>
 </main>
