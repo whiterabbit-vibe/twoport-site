@@ -1273,3 +1273,4 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .get-apps .fine { margin-top: .55rem; }
 .buy-info .cta-row { margin-top: .2rem; justify-content: flex-start; }
 @media (max-width: 860px) { .get-apps { padding: 1.6rem 0 0; border-left: 0; border-top: 1px solid var(--line); } }
+.founder[hidden] { display: none; }

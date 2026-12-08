@@ -824,6 +824,17 @@
   } catch (e) {}
   var source = ref ? 'website:' + ref : 'website';
 
+  // The launch offer in the price box: shown while supabase/functions/launch-offer says
+  // LAUNCH9 has uses left. The count shows only once enough are taken to look alive.
+  var launch = document.getElementById('launch-offer');
+  if (launch && window.fetch) fetch('https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer?status')
+    .then(function (r) { return r.json(); })
+    .then(function (o) {
+      if (!o || !o.active) return;
+      if (o.taken >= 20) document.getElementById('launch-count').textContent = o.left + ' of ' + o.limit + ' left.';
+      launch.hidden = false;
+    }).catch(function () {});
+
   var wl = document.getElementById('wl');
   if (wl) wl.addEventListener('submit', function (e) {
     e.preventDefault();

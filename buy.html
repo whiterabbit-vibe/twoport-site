@@ -17,10 +17,17 @@
   // Live "TwoPort for Mac". Empty = not on sale: /buy says "soon".
   var PRODUCT = "pdt_0NpNVgDzJ6oGmlAXGcAbG";
   var TEST_PRODUCT = "pdt_0NpNV3YjWl3tXCnGPa3Ub";
+  // The launch offer ($9 for the first 100 buyers, LAUNCH9 applied for them) lives in the
+  // Supabase function supabase/functions/launch-offer; it falls back to the $19 checkout
+  // by itself. Empty = skip it. ?founder (the founders' email) skips it, so the founders'
+  // own code can be typed at the plain checkout.
+  var LAUNCH = "https://pgltzghipfepvdniibpl.supabase.co/functions/v1/launch-offer";
   (function () {
     var q = new URLSearchParams(location.search);
     var test = q.has('test');
+    if (!test && LAUNCH && PRODUCT && !q.has('founder')) { location.replace(LAUNCH); return; }
     q.delete('test');
+    q.delete('founder');
     var product = test ? TEST_PRODUCT : PRODUCT;
     if (!product) return;
     var u = new URL((test ? 'https://test.checkout.dodopayments.com/buy/' : 'https://checkout.dodopayments.com/buy/') + product);
