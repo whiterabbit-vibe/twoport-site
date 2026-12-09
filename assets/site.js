@@ -833,6 +833,11 @@
       if (!o || !o.active) return;
       if (o.taken >= 20) document.getElementById('launch-count').textContent = o.left + ' of ' + o.limit + ' left.';
       launch.hidden = false;
+      // $19 struck through, $9 shown: the hero line and the price box.
+      var now = document.getElementById('price-now');
+      if (now) now.textContent = '$9';
+      document.querySelectorAll('.launch-on').forEach(function (el) { el.hidden = false; });
+      document.querySelectorAll('.launch-off').forEach(function (el) { el.hidden = true; });
     }).catch(function () {});
 
   var wl = document.getElementById('wl');

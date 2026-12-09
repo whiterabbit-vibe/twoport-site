@@ -1274,3 +1274,12 @@ html:not(.js) .drum b:not(.on) { display: none; }
 .buy-info .cta-row { margin-top: .2rem; justify-content: flex-start; }
 @media (max-width: 860px) { .get-apps { padding: 1.6rem 0 0; border-left: 0; border-top: 1px solid var(--line); } }
 .founder[hidden] { display: none; }
+
+/* Hero price line, and the launch offer ($9 while launch-offer has spots; script swaps it in). */
+.offer { margin: 1rem auto 0; display: inline-block; padding: .45rem 1rem; border-radius: 18px; background: var(--phone-soft); color: var(--ink); font-size: .98rem; }
+.offer b { font-weight: 650; color: var(--phone); }
+.offer s, .price s.launch-on { color: var(--faint); text-decoration-thickness: 2px; }
+.offer + .fine { margin-top: .6rem; }
+.launch-on[hidden], .launch-off[hidden] { display: none; }
+.founder .tag { display: inline-block; font-size: .72rem; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: var(--phone); border-radius: 6px; padding: .1rem .45rem; margin-right: .35rem; line-height: 1.5; vertical-align: .1em; }
+.price s.launch-on { font-size: clamp(1.4rem, 3vw, 1.9rem); }
