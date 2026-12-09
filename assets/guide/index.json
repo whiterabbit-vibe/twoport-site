@@ -15,7 +15,7 @@
   "line": "Type a name, or ask for every video on the phone, newest first.",
   "voice": "Looking for something? Type a name, or ask for every video on the phone, newest first.",
   "group": "Your phone on your Mac",
-  "duration": 6.8,
+  "duration": 6.7,
   "mp4": "/assets/guide/search.mp4",
   "poster": "/assets/guide/search.jpg"
  },
@@ -25,7 +25,7 @@
   "line": "Double-click a video and it plays straight from the phone. Save a copy only if you want one.",
   "voice": "Double-click a video, and it plays straight from the phone. Save a copy only if you want one.",
   "group": "Your phone on your Mac",
-  "duration": 7.1,
+  "duration": 7,
   "mp4": "/assets/guide/watch-video.mp4",
   "poster": "/assets/guide/watch-video.jpg"
  },
@@ -55,7 +55,7 @@
   "line": "Yours, a work phone, the family's. Each one shows up by name.",
   "voice": "More than one phone? Yours, a work phone, the family's. Each one shows up by name.",
   "group": "Your phone on your Mac",
-  "duration": 6.7,
+  "duration": 6.6,
   "mp4": "/assets/guide/several-phones.mp4",
   "poster": "/assets/guide/several-phones.jpg"
  },
@@ -75,7 +75,7 @@
   "line": "Right-click files in Finder, or drop them on TwoPort in the menu bar.",
   "voice": "Going the other way? Right-click files in Finder, or drop them on TwoPort in the menu bar.",
   "group": "Moving files",
-  "duration": 8.6,
+  "duration": 8.5,
   "mp4": "/assets/guide/send-to-phone.mp4",
   "poster": "/assets/guide/send-to-phone.jpg"
  },
@@ -85,7 +85,7 @@
   "line": "Drag photos and files out of the TwoPort window into any folder on your Mac.",
   "voice": "Drag photos and files out of the TwoPort window, into any folder on your Mac.",
   "group": "Moving files",
-  "duration": 6.3,
+  "duration": 6.2,
   "mp4": "/assets/guide/drag-to-mac.mp4",
   "poster": "/assets/guide/drag-to-mac.jpg"
  },
@@ -95,7 +95,7 @@
   "line": "Press ⌘C in the TwoPort window and ⌘V in any Finder folder. Nothing downloads until you paste.",
   "voice": "Copy on your phone, and paste in Finder. Nothing downloads until you paste.",
   "group": "Moving files",
-  "duration": 6.4,
+  "duration": 6.3,
   "mp4": "/assets/guide/paste-in-finder.mp4",
   "poster": "/assets/guide/paste-in-finder.jpg"
  },
@@ -145,7 +145,7 @@
   "line": "Photos and files keep the day they were made, not the day they were copied.",
   "voice": "Your photos keep the day they were taken, not the day they were copied.",
   "group": "Backup",
-  "duration": 5.8,
+  "duration": 5.7,
   "mp4": "/assets/guide/original-dates.mp4",
   "poster": "/assets/guide/original-dates.jpg"
  },
@@ -185,7 +185,7 @@
   "line": "A button in your phone's quick settings sends whatever you just copied.",
   "voice": "Or tap Send clipboard, right in your phone's quick settings.",
   "group": "Copy and paste",
-  "duration": 5.8,
+  "duration": 5.7,
   "mp4": "/assets/guide/clip-button.mp4",
   "poster": "/assets/guide/clip-button.jpg"
  },
@@ -195,7 +195,7 @@
   "line": "Copy a screenshot on your Mac and paste it into a chat on your phone, and back.",
   "voice": "Photos and files copy too. Grab a screenshot on your Mac, and paste it straight into a chat.",
   "group": "Copy and paste",
-  "duration": 7.6,
+  "duration": 7.5,
   "mp4": "/assets/guide/clip-files.mp4",
   "poster": "/assets/guide/clip-files.jpg"
  },
@@ -205,7 +205,7 @@
   "line": "Everything you copied on either side, a click away on your Mac.",
   "voice": "Everything you copied, on either side, is a click away on your Mac.",
   "group": "Copy and paste",
-  "duration": 5.8,
+  "duration": 5.7,
   "mp4": "/assets/guide/clip-history.mp4",
   "poster": "/assets/guide/clip-history.jpg"
  },
@@ -235,7 +235,7 @@
   "line": "Whenever your phone and Mac are on the same Wi-Fi. Nothing to tap.",
   "voice": "Whenever your phone and Mac are on the same Wi-Fi, they connect again. Nothing to tap.",
   "group": "Always connected",
-  "duration": 6.9,
+  "duration": 6.8,
   "mp4": "/assets/guide/reconnects.mp4",
   "poster": "/assets/guide/reconnects.jpg"
  },
@@ -245,7 +245,7 @@
   "line": "Lock your phone or your Mac. A transfer carries on.",
   "voice": "Lock your phone, or your Mac. A transfer carries on.",
   "group": "Always connected",
-  "duration": 5.8,
+  "duration": 5.7,
   "mp4": "/assets/guide/screen-lock.mp4",
   "poster": "/assets/guide/screen-lock.jpg"
  },
@@ -315,7 +315,7 @@
   "line": "If the Wi-Fi drops mid-way, a big batch carries on from where it stopped.",
   "voice": "And if the Wi-Fi drops halfway, a big batch picks up right where it stopped.",
   "group": "Friends and other phones",
-  "duration": 6,
+  "duration": 5.9,
   "mp4": "/assets/guide/picks-up.mp4",
   "poster": "/assets/guide/picks-up.jpg"
  }
