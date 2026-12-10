@@ -39,6 +39,11 @@
   .answer .ours h2 { margin-top: 0; }
   .answer li b { color: var(--ink); }
   .answer .feats { margin-top: .4rem; }
+  .answer .tour-frame { position: relative; }
+  .answer .tour-sound { position: absolute; left: .8rem; top: .8rem; display: inline-flex; white-space: nowrap; align-items: center; gap: .5rem; padding: .7rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .answer .tour-sound svg { width: 1.2em; height: 1.2em; }
+  .answer .tour-sound:hover { background: var(--mac); }
+  .answer .tour-sound[hidden] { display: none; }
   .answer .ours h3 { margin-top: 1.6em; }
 </style>
 <script type="application/ld+json">
@@ -162,9 +167,12 @@
     <section class="ours" id="twoport" aria-labelledby="twoport-h">
       <h2 id="twoport-h">TwoPort, the one we make</h2>
       <p>TwoPort is a Mac app and a free Android app. Pair them once by scanning a code. From then on, your whole phone opens in a window on your Mac whenever both are on the same Wi-Fi: every folder, not just photos. Drag files out, drag files in. Plug in a cable and it's faster.</p>
-      <figure>
-        <video controls muted playsinline preload="none" poster="assets/clips/browse-mac.jpg" width="1280" height="832"><source src="assets/clips/browse-mac.mp4" type="video/mp4"></video>
-        <figcaption class="fine">A real recording: an Android phone's folders in TwoPort on a MacBook.</figcaption>
+      <figure class="tour">
+        <div class="tour-frame">
+          <video id="tour" muted playsinline preload="none" poster="assets/guide/onboarding.jpg" width="1280" height="720"><source src="assets/guide/onboarding.mp4" type="video/mp4"></video>
+          <button type="button" class="tour-sound" id="tour-sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Play with sound</button>
+        </div>
+        <figcaption class="fine">The TwoPort tour, 1 min 50 s: setting it up and what it does.</figcaption>
       </figure>
       <h3>What it does</h3>
       <ul class="feats">
@@ -203,5 +211,28 @@
 </footer>
 
 <script src="assets/site.js"></script>
+<script>
+  // The tour: browsers only autoplay video with the sound off, so it plays
+  // silently once it scrolls into view (its captions carry the words), and
+  // "Play with sound" restarts it from the top with the voice on.
+  (function () {
+    var v = document.getElementById('tour'), b = document.getElementById('tour-sound');
+    if (!v || !b) return;
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!v.muted) return;
+          if (e.isIntersecting) { v.loop = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: .5 }).observe(v);
+    }
+    b.addEventListener('click', function () {
+      v.loop = false; v.currentTime = 0; v.muted = false; v.controls = true; b.hidden = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  })();
+</script>
 </body>
 </html>
