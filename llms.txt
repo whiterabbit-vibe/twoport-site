@@ -1,0 +1,23 @@
+# TwoPort
+
+> TwoPort is a Mac app and a free Android app that move photos and files between an Android phone and a Mac, over your own Wi-Fi or a USB cable. Your whole phone opens in a Mac window; you can back it up, send files both ways, and copy on one device and paste on the other. Nothing goes through a cloud and there is no account. It is a replacement for Google's Android File Transfer, which Google no longer offers for the Mac.
+
+- Mac: macOS 14 Sonoma or later. Every feature free for 7 days, then $19 once (one licence for up to 3 Macs, free updates for all of TwoPort 1). No subscription.
+- Android: Android 8 or later, free on Google Play.
+- Setup: install both, then scan the code the Mac shows with the phone.
+- Does not mirror the phone's screen; works with Android phones, not iPhone (an iPhone can send photos and text with Quick Send from its browser).
+
+## Pages
+
+- [Home](https://twoport.app/): what TwoPort does, recorded demos, price and questions
+- [Features](https://twoport.app/features.html): every feature, with a line on how each works
+- [Compare](https://twoport.app/compare.html): TwoPort next to AirDrop, Quick Share, MacDroid, AirDroid, KDE Connect, LocalSend and OpenMTP, and what they charge
+- [Press kit](https://twoport.app/press.html): facts, feature list, app icon and recordings
+- [Privacy policy](https://twoport.app/privacy.html)
+- [Refund policy](https://twoport.app/refund.html): 14-day money-back guarantee
+
+## Get it
+
+- [Download for Mac](https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort.dmg)
+- [Google Play](https://play.google.com/store/apps/details?id=app.twoport.android)
+- Contact: contact@twoport.app

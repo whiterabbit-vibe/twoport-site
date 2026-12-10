@@ -15,6 +15,15 @@ Live at **https://twoport.app**, served by GitHub Pages from the public repo `wh
 - **Google Play.** `android.html` (twoport.app/android) says "on its way" until `LIVE = true`; the Mac app's first-run pairing and `pair.html` link there. Switch it on the day the Play listing is public.
 - **Social preview.** The home page has a 1200×630 card (`assets/og.png`); the other pages use the app icon.
 
+## Search (SEO)
+
+- `robots.txt` lets everything be crawled and points to `sitemap.xml`. The noindex pages (buy, pair, thanks, android, 404) stay crawlable so search engines can read their noindex.
+- `sitemap.xml` lists only the indexable pages. Add a new page there, and bump a page's `lastmod` when its content changes.
+- `index.html` carries JSON-LD (Organization, WebSite, the Mac app at $19, the free Android app, FAQPage). **If you change the price, the requirements or a home-page question, change the JSON-LD too**: its FAQ text is a copy of the visible questions.
+- `llms.txt`: a short plain summary for AI tools. Keep its price and requirements in step with the site.
+- `404.html`: GitHub Pages serves it for any missing path, so its links and assets are absolute (`/assets/…`).
+- Home `<title>` says "Android file transfer for Mac" (lower case: the generic job, not Google's product name).
+
 ## Pages the apps rely on
 
 - `pair.html`: where a phone's own camera lands when it scans the Mac's pairing code (`https://twoport.app/pair#…`). It never reads the part after `#` (the pairing secret) and drops it from the address bar.

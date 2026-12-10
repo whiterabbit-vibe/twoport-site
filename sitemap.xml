@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Indexable pages only (buy, pair, thanks, android and 404 are noindex).
+     lastmod = the day the page's content last changed; update it when you edit a page. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://twoport.app/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/features.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/compare.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/press.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/requests.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://twoport.app/terms.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://twoport.app/refund.html</loc><lastmod>2026-12-08</lastmod></url>
+</urlset>

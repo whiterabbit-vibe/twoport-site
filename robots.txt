@@ -1,0 +1,6 @@
+# twoport.app: every page may be crawled. The checkout, pairing and thank-you
+# pages carry their own noindex, so they stay open here for crawlers to read it.
+User-agent: *
+Allow: /
+
+Sitemap: https://twoport.app/sitemap.xml

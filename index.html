@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
-<title>TwoPort</title>
-<meta name="description" content="See your Android phone's photos and files on your Mac, and copy on one, paste on the other. Over your own Wi-Fi or a cable, with no cloud and no account.">
+<title>TwoPort: Android file transfer for Mac, over Wi-Fi</title>
+<meta name="description" content="Move photos and files between your Android phone and your Mac, over your own Wi-Fi or a cable. Your whole phone in a Mac window, backup, copy and paste. No cloud.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="canonical" href="https://twoport.app/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://twoport.app/">
-<meta property="og:title" content="TwoPort: see your Android phone's photos and files on your Mac">
-<meta property="og:description" content="See your Android phone's photos and files on your Mac, and copy on one, paste on the other. Over your own Wi-Fi or a cable, with no cloud and no account.">
+<meta property="og:title" content="TwoPort: Android file transfer for Mac, over Wi-Fi">
+<meta property="og:description" content="Move photos and files between your Android phone and your Mac, over your own Wi-Fi or a cable. Your whole phone in a Mac window, backup, copy and paste. No cloud.">
 <meta property="og:image" content="https://twoport.app/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,6 +21,132 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://twoport.app/#org",
+   "name": "TwoPort",
+   "url": "https://twoport.app/",
+   "logo": "https://twoport.app/assets/app-icon.png",
+   "email": "contact@twoport.app"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://twoport.app/#website",
+   "name": "TwoPort",
+   "url": "https://twoport.app/",
+   "publisher": {
+    "@id": "https://twoport.app/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://twoport.app/#mac",
+   "name": "TwoPort for Mac",
+   "description": "Move photos and files between an Android phone and a Mac over your own Wi-Fi or a USB cable: browse the whole phone in a Mac window, back it up, and copy on one, paste on the other. No cloud and no account.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "macOS 14 or later",
+   "url": "https://twoport.app/",
+   "downloadUrl": "https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort.dmg",
+   "image": "https://twoport.app/assets/og.png",
+   "screenshot": "https://twoport.app/assets/og.png",
+   "publisher": {
+    "@id": "https://twoport.app/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "19.00",
+    "priceCurrency": "USD",
+    "url": "https://twoport.app/buy",
+    "availability": "https://schema.org/InStock",
+    "description": "One-time purchase after a 7-day free trial. One licence for up to 3 of your Macs."
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://twoport.app/#android",
+   "name": "TwoPort for Android",
+   "description": "The free phone half of TwoPort: pairs with TwoPort on your Mac by scanning a code.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 8 or later",
+   "installUrl": "https://play.google.com/store/apps/details?id=app.twoport.android",
+   "publisher": {
+    "@id": "https://twoport.app/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://twoport.app/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I set it up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Install TwoPort on your Mac and your phone, then scan the code your Mac shows. That's it: from then on they find each other whenever they're on the same Wi-Fi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace Android File Transfer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google no longer offers Android File Transfer for the Mac. TwoPort opens your whole phone in a Mac window, like it did, and works over Wi-Fi as well as a cable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a cable?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Your phone and Mac just need to be on the same Wi-Fi. A USB cable is optional: it's faster, and it works where the Wi-Fi keeps devices apart, like some offices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it show my phone's screen on the Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. TwoPort moves things between the two: photos, videos, files and what you copy. Your phone's screen and apps stay on the phone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it private?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Files go straight from your phone to your Mac, encrypted. Nothing is uploaded and there's no account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which phones and Macs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any phone with Android 8 or later, and a Mac with macOS 14 Sonoma or later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The app is for Android. An iPhone can still send photos and text to your Mac with Quick Send, from its web browser."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -435,6 +561,7 @@
       <div class="head" style="margin:0"><h2>Good to know.</h2></div>
       <div class="faq-list">
         <details open><summary>How do I set it up?</summary><p>Install TwoPort on your Mac and your phone, then scan the code your Mac shows. That's it: from then on they find each other whenever they're on the same Wi-Fi.</p></details>
+        <details><summary>Does it replace Android File Transfer?</summary><p>Yes. Google no longer offers Android File Transfer for the Mac. TwoPort opens your whole phone in a Mac window, like it did, and works over Wi-Fi as well as a cable.</p></details>
         <details><summary>Do I need a cable?</summary><p>No. Your phone and Mac just need to be on the same Wi-Fi. A USB cable is optional: it's faster, and it works where the Wi-Fi keeps devices apart, like some offices.</p></details>
         <details><summary>Does it show my phone's screen on the Mac?</summary><p>No. TwoPort moves things between the two: photos, videos, files and what you copy. Your phone's screen and apps stay on the phone.</p></details>
         <details><summary>Is it private?</summary><p>Yes. Files go straight from your phone to your Mac, encrypted. Nothing is uploaded and there's no account.</p></details>
