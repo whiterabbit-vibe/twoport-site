@@ -13,6 +13,7 @@
 - [Features](https://twoport.app/features.html): every feature, with a line on how each works
 - [Compare](https://twoport.app/compare.html): TwoPort next to AirDrop, Quick Share, MacDroid, AirDroid, KDE Connect, LocalSend and OpenMTP, and what they charge
 - [Android File Transfer for Mac is gone: what to use now](https://twoport.app/android-file-transfer-mac.html): every way that still works, free ones first
+- [Android File Transfer not working on Mac: the fixes](https://twoport.app/android-file-transfer-not-working-mac.html): the fixes in order, and what to use when it still won't connect
 - [Press kit](https://twoport.app/press.html): facts, feature list, app icon and recordings
 - [Privacy policy](https://twoport.app/privacy.html)
 - [Refund policy](https://twoport.app/refund.html): 14-day money-back guarantee

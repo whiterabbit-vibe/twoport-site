@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>Android File Transfer not working on Mac? The fixes</title>
+<meta name="description" content="Android File Transfer says No Android device found or can't access storage? The fixes that work, in the order to try them, and what to use when it still won't connect.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="canonical" href="https://twoport.app/android-file-transfer-not-working-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://twoport.app/android-file-transfer-not-working-mac.html">
+<meta property="og:title" content="Android File Transfer not working on Mac? The fixes">
+<meta property="og:description" content="The fixes that work, in the order to try them.">
+<meta property="og:image" content="https://twoport.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The TwoPort window on a Mac showing a Galaxy phone's camera photos, next to the phone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<!-- Answer page 2 (store/marketing-plan.md §2). Same layout and TwoPort box
+     as android-file-transfer-mac.html; facts dated, re-check when editing. -->
+<style>
+  .answer h3 { font-size: 1.05rem; letter-spacing: -.01em; margin-top: 1.8em; }
+  .answer ol { padding-left: 1.3em; }
+  .answer ol li, .answer ul li { color: var(--muted); }
+  .answer .limits { font-size: .95rem; }
+  .answer .compare-scroll { margin-top: 1.2rem; }
+  .answer table { min-width: 0; }
+  .answer figure { margin: 1.6rem 0 0; }
+  .answer video { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
+  .answer figcaption { margin-top: .6rem; }
+  .answer .cta-row { justify-content: flex-start; margin-top: 1.4rem; }
+  .answer .ours { margin-top: 2.6em; padding: 1.4rem 1.5rem 1.6rem; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
+  .answer .ours h2 { margin-top: 0; }
+  .answer li b { color: var(--ink); }
+  .answer .feats { margin-top: .4rem; }
+  .answer .tour-frame { position: relative; }
+  .answer .tour-sound { position: absolute; left: .8rem; top: .8rem; display: inline-flex; white-space: nowrap; align-items: center; gap: .5rem; padding: .7rem 1.15rem; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .answer .tour-sound svg { width: 1.2em; height: 1.2em; }
+  .answer .tour-sound:hover { background: var(--mac); }
+  .answer .tour-sound[hidden] { display: none; }
+  .answer .ours h3 { margin-top: 1.6em; }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://twoport.app/android-file-transfer-not-working-mac.html#article",
+   "headline": "Android File Transfer not working on Mac? The fixes",
+   "description": "Android File Transfer says No Android device found or can't access storage? The fixes that work, in the order to try them, and what to use when it still won't connect.",
+   "datePublished": "2026-12-11",
+   "dateModified": "2026-12-11",
+   "image": "https://twoport.app/assets/og.png",
+   "mainEntityOfPage": "https://twoport.app/android-file-transfer-not-working-mac.html",
+   "author": {"@type": "Organization", "@id": "https://twoport.app/#org", "name": "TwoPort", "url": "https://twoport.app/"},
+   "publisher": {"@type": "Organization", "@id": "https://twoport.app/#org", "name": "TwoPort", "logo": {"@type": "ImageObject", "url": "https://twoport.app/assets/app-icon.png"}}
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "TwoPort", "item": "https://twoport.app/"},
+    {"@type": "ListItem", "position": 2, "name": "Android File Transfer not working on Mac", "item": "https://twoport.app/android-file-transfer-not-working-mac.html"}
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">TwoPort</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="./#demo">What it does</a>
+      <a href="features.html">Features</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#faq">Questions</a>
+    </nav>
+    <a class="btn btn-primary" href="./#download">Download</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back" href="./">← TwoPort home</a>
+      <span class="kicker">Guide</span>
+      <h1>Android File Transfer not working on your Mac? Here are the fixes.</h1>
+      <p class="lede">"No Android device found", "Could not connect to device", "Can't access device storage". It's nearly always one of a few things. Try these in order.</p>
+      <p class="fine">Updated <time datetime="2026-12-11">11 December 2026</time>. We make TwoPort, which avoids the cable altogether; it's at the end, after the fixes.</p>
+    </div>
+  </section>
+
+  <article class="wrap legal answer">
+    <h2>The short answer</h2>
+    <p>Unlock the phone, set its USB notification to <b>File transfer</b>, use a cable that carries data plugged straight into the Mac, and quit Samsung Smart Switch if it's open. On a Mac with an Apple chip, the app also needs Rosetta. That fixes most cases.</p>
+
+    <h2>The fixes, in order</h2>
+
+    <h3 id="unlock">1. Unlock the phone, and allow access</h3>
+    <p>A locked phone doesn't share its files. Unlock it after plugging in, and if the phone asks whether to allow access to phone data, tap <b>Allow</b>.</p>
+
+    <h3 id="usb-mode">2. Set the USB mode to File transfer</h3>
+    <p>By default, most phones only charge over USB. Pull down the notifications, tap the USB notification, and choose <b>File transfer</b> (on some phones <b>Transferring files</b> or <b>MTP</b>). If it's already set and still not working, switch to <b>Transferring images</b>, then back to <b>File transfer</b>.</p>
+
+    <h3 id="cable">3. Check the cable and the port</h3>
+    <p>Many cables only charge. Use the one that came with the phone, or another you know carries data. Plug it straight into the Mac, not into a hub, dock or monitor, and try a different port.</p>
+
+    <h3 id="other-apps">4. Quit apps that grab the phone first</h3>
+    <p>Only one app can use the phone over USB at a time. Quit <b>Samsung Smart Switch</b> (and its icon in the menu bar), OpenMTP, and Image Capture or Photos if they opened when you plugged in. Then unplug and plug in again.</p>
+
+    <h3 id="rosetta">5. On an Apple-chip Mac: install Rosetta</h3>
+    <p>Android File Transfer was only ever made for Intel Macs. On a Mac with an M-series chip it runs through Apple's Rosetta. If the app won't open, or macOS offers to install Rosetta, accept. Apple has said that after macOS 27, Rosetta stays only for some older games, so expect this app to stop opening on newer versions.</p>
+
+    <h3 id="restart">6. Restart both</h3>
+    <p>Unplug, restart the phone and the Mac, then connect again with the phone unlocked.</p>
+
+    <h3 id="default">7. Make File transfer the default (Android 9 and later)</h3>
+    <p>If you have to pick File transfer every single time, you can make it the default:</p>
+    <ol>
+      <li>Open <b>Settings › About phone</b> (on Samsung, <b>About phone › Software information</b>) and tap <b>Build number</b> seven times. This turns on Developer options.</li>
+      <li>Open <b>Settings › System › Developer options</b> (on Samsung, <b>Settings › Developer options</b>).</li>
+      <li>Tap <b>Default USB configuration</b> and choose <b>File transfer</b>.</li>
+    </ol>
+
+    <h3 id="reinstall">8. Reinstall, carefully</h3>
+    <p>Reinstalling sometimes helps, but Google no longer offers Android File Transfer for the Mac. Copies on other download sites aren't offered by Google. If you don't have the original installer, it's a good moment to <a href="android-file-transfer-mac.html">switch to something that's still updated</a>.</p>
+
+    <h2>Still not working?</h2>
+    <p>Then it's time for something else. The free options are Image Capture for photos (already on your Mac) and OpenMTP for any file, both with a cable, or LocalSend over Wi-Fi. They're all explained, with steps, in <a href="android-file-transfer-mac.html">Android File Transfer for Mac is gone: what to use now</a>.</p>
+
+    <section class="ours" id="twoport" aria-labelledby="twoport-h">
+      <h2 id="twoport-h">TwoPort, the one we make</h2>
+      <p>TwoPort is a Mac app and a free Android app. Pair them once by scanning a code. From then on, your whole phone opens in a window on your Mac whenever both are on the same Wi-Fi: every folder, not just photos. Drag files out, drag files in. Plug in a cable and it's faster.</p>
+      <figure class="tour">
+        <div class="tour-frame">
+          <video id="tour" muted playsinline preload="none" poster="assets/guide/onboarding.jpg" width="1280" height="720"><source src="assets/guide/onboarding.mp4" type="video/mp4"></video>
+          <button type="button" class="tour-sound" id="tour-sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Play with sound</button>
+        </div>
+        <figcaption class="fine">The TwoPort tour, 1 min 50 s: setting it up and what it does.</figcaption>
+      </figure>
+      <h3>What it does</h3>
+      <ul class="feats">
+        <li><b>Scan once, and that's it.</b> Scan the code your Mac shows one time. After that, your phone and Mac connect by themselves whenever they're on the same Wi-Fi.</li>
+        <li><b>Wireless or with a cable, your choice.</b> Over your own Wi-Fi, or plug in a USB cable when you want it faster. Unplug and it carries on over Wi-Fi.</li>
+        <li><b>Search the whole phone</b> from your Mac, play its videos without downloading them, and rename, delete or make folders.</li>
+        <li><b>Back up only what's new</b> in one click: the kinds of files you pick, original dates kept, photos sorted by month.</li>
+        <li><b>Copy on one, paste on the other</b>, with a clipboard history on your Mac. Passwords never cross.</li>
+        <li><b>Your phone's battery on your Mac</b>, and <b>Ring Phone</b> when you can't find it, even on silent.</li>
+        <li><b>Open a link on the other device</b>: from your Mac to your phone, or from your phone to your Mac.</li>
+        <li><b>Several phones on one Mac</b>: yours, a work phone, the family's.</li>
+        <li><b>Quick Send</b>: a friend scans a code and sends you photos from their phone's browser, no app needed.</li>
+        <li><b>Keeps going</b> when the screens lock, and picks up where it stopped if the Wi-Fi drops.</li>
+      </ul>
+      <p><a href="features.html">Every feature, with a recording of each →</a></p>
+      <p>No cloud and no account: files go straight between your devices, encrypted.</p>
+      <p>Mac with macOS 14 or later, Android 8 or later. Every feature is free for 7 days, then $19 once for up to 3 of your Macs. No subscription.</p>
+      <ul>
+        <li>Free updates for all of TwoPort 1, and help by email for as long as you use it.</li>
+        <li>Can't afford it? <a href="./#pricing">Ask for a free licence</a>. You don't have to explain.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort.dmg">Download for Mac</a>
+        <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=app.twoport.android">Get it on Google Play</a>
+      </div>
+    </section>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">TwoPort</a>
+    <nav aria-label="Footer"><a href="features.html">Features</a><a href="./#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="android-file-transfer-mac.html">Android File Transfer for Mac</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
+    <span>© 2026 TwoPort</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+  // The tour: browsers only autoplay video with the sound off, so it plays
+  // silently once it scrolls into view (its captions carry the words), and
+  // "Play with sound" restarts it from the top with the voice on.
+  (function () {
+    var v = document.getElementById('tour'), b = document.getElementById('tour-sound');
+    if (!v || !b) return;
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!v.muted) return;
+          if (e.isIntersecting) { v.loop = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: .5 }).observe(v);
+    }
+    b.addEventListener('click', function () {
+      v.loop = false; v.currentTime = 0; v.muted = false; v.controls = true; b.hidden = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  })();
+</script>
+</body>
+</html>
