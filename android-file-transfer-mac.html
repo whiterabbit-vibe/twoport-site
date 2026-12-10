@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<title>Android File Transfer for Mac is gone: what to use now</title>
+<meta name="description" content="Google no longer offers Android File Transfer for the Mac. The ways that still work, free ones first: Image Capture, OpenMTP, LocalSend, AirDrop through Quick Share, and TwoPort.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="canonical" href="https://twoport.app/android-file-transfer-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://twoport.app/android-file-transfer-mac.html">
+<meta property="og:title" content="Android File Transfer for Mac is gone: what to use now">
+<meta property="og:description" content="The ways that still work to move files between an Android phone and a Mac, free ones first.">
+<meta property="og:image" content="https://twoport.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The TwoPort window on a Mac showing a Galaxy phone's camera photos, next to the phone.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<!-- An answer page (store/marketing-plan.md §2): answers one search fully,
+     free ways first, TwoPort as the easy option. Facts are dated; re-check
+     them (and the JSON-LD dateModified + sitemap lastmod) when you edit. -->
+<style>
+  .answer h3 { font-size: 1.05rem; letter-spacing: -.01em; margin-top: 1.8em; }
+  .answer ol { padding-left: 1.3em; }
+  .answer ol li, .answer ul li { color: var(--muted); }
+  .answer .limits { font-size: .95rem; }
+  .answer .compare-scroll { margin-top: 1.2rem; }
+  .answer table { min-width: 0; }
+  .answer figure { margin: 1.6rem 0 0; }
+  .answer video { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); }
+  .answer figcaption { margin-top: .6rem; }
+  .answer .cta-row { justify-content: flex-start; margin-top: 1.4rem; }
+  .answer .ours { margin-top: 2.6em; padding: 1.4rem 1.5rem 1.6rem; border-radius: 20px; border: 1px solid var(--line); background: var(--surface); }
+  .answer .ours h2 { margin-top: 0; }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://twoport.app/android-file-transfer-mac.html#article",
+   "headline": "Android File Transfer for Mac is gone: what to use now",
+   "description": "Google no longer offers Android File Transfer for the Mac. The ways that still work, free ones first: Image Capture, OpenMTP, LocalSend, AirDrop through Quick Share, and TwoPort.",
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "image": "https://twoport.app/assets/og.png",
+   "mainEntityOfPage": "https://twoport.app/android-file-transfer-mac.html",
+   "author": {"@type": "Organization", "@id": "https://twoport.app/#org", "name": "TwoPort", "url": "https://twoport.app/"},
+   "publisher": {"@type": "Organization", "@id": "https://twoport.app/#org", "name": "TwoPort", "logo": {"@type": "ImageObject", "url": "https://twoport.app/assets/app-icon.png"}}
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "TwoPort", "item": "https://twoport.app/"},
+    {"@type": "ListItem", "position": 2, "name": "Android File Transfer for Mac is gone", "item": "https://twoport.app/android-file-transfer-mac.html"}
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="28" height="28">TwoPort</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="./#demo">What it does</a>
+      <a href="features.html">Features</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#faq">Questions</a>
+    </nav>
+    <a class="btn btn-primary" href="./#download">Download</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back" href="./">← TwoPort home</a>
+      <span class="kicker">Guide</span>
+      <h1>Android File Transfer for Mac is gone. Here's what to use now.</h1>
+      <p class="lede">Google no longer offers its Android File Transfer app for the Mac. These are the ways that still work, free ones first.</p>
+      <p class="fine">Updated <time datetime="2026-12-10">10 December 2026</time>. We make TwoPort, one of the options below, so we've said where each of the others is the better pick.</p>
+    </div>
+  </section>
+
+  <article class="wrap legal answer">
+    <h2>The short answer</h2>
+    <div class="compare-scroll">
+      <table>
+        <thead><tr><th scope="col">If you want to</th><th scope="col">Use</th><th scope="col">Cost</th></tr></thead>
+        <tbody>
+          <tr><td>Copy camera photos and videos with a cable</td><td><a href="#image-capture">Image Capture</a>, already on your Mac</td><td>Free</td></tr>
+          <tr><td>Copy any kind of file with a cable</td><td><a href="#openmtp">OpenMTP</a></td><td>Free, open source</td></tr>
+          <tr><td>Send a few files over Wi-Fi</td><td><a href="#localsend">LocalSend</a>, or <a href="#airdrop">AirDrop</a> from a recent Pixel or Galaxy</td><td>Free</td></tr>
+          <tr><td>Open your whole phone on your Mac, over Wi-Fi or a cable</td><td><a href="#twoport">TwoPort</a></td><td>$19 once, 7 days free</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>What happened to Android File Transfer</h2>
+    <p>Android File Transfer was Google's small Mac app for copying files to and from an Android phone over a USB cable. A Mac can't open an Android phone's storage by itself: phones share their files over a protocol called MTP, which macOS doesn't read. So for years this app was the official way to do it.</p>
+    <p>In 2024 Google removed it from the Android website. If you still have a copy, it may still open, but it gets no fixes. Copies on other download sites aren't offered by Google.</p>
+
+    <h2>Free ways that still work</h2>
+
+    <h3 id="image-capture">1. Image Capture: photos and videos, with a cable</h3>
+    <p>Image Capture comes with every Mac. It's the simplest choice when all you want is the camera roll.</p>
+    <ol>
+      <li>Plug your phone into the Mac and unlock it.</li>
+      <li>On the phone, tap the USB notification and choose <b>Transferring images</b> (on some phones it's called <b>PTP</b>).</li>
+      <li>On the Mac, open <b>Image Capture</b> from Applications and pick your phone on the left.</li>
+      <li>Choose a folder to save to, then import everything or just the photos you select.</li>
+    </ol>
+    <p class="limits">Limits: it only shows photos and videos. Documents, downloads and WhatsApp files aren't there, and nothing goes back to the phone.</p>
+
+    <h3 id="openmtp">2. OpenMTP: any file, with a cable</h3>
+    <p>OpenMTP is a free, open-source app by an independent developer. It shows your Mac on one side and your phone on the other, and you drag files between them.</p>
+    <ol>
+      <li>Download it from <a href="https://openmtp.ganeshrvel.com" rel="noopener">openmtp.ganeshrvel.com</a> (there's a version for Apple silicon and one for Intel Macs).</li>
+      <li>Plug in the phone, unlock it, and set the USB notification to <b>File transfer</b>.</li>
+      <li>Open OpenMTP.</li>
+    </ol>
+    <p>If it can't see your phone, quit Android File Transfer, Samsung Smart Switch or any other phone app first: only one app can use the phone over USB at a time.</p>
+    <p class="limits">Limits: cable only, so you plug in each time.</p>
+
+    <h3 id="localsend">3. LocalSend: a few files, over Wi-Fi</h3>
+    <p>LocalSend is free and open source. Install it on the phone and the Mac, keep both on the same Wi-Fi, pick files on one and choose the other device.</p>
+    <p class="limits">Limits: you send the files you pick on one side. You can't look through the phone from the Mac.</p>
+
+    <h3 id="airdrop">4. AirDrop through Quick Share: recent phones</h3>
+    <p>Newer Pixel and Galaxy phones, and a growing list from other makers, can now send to a Mac with AirDrop from Quick Share. On the Mac, let AirDrop receive from Everyone, then share from the phone with Quick Share. Google keeps the list of phones on its Quick Share page.</p>
+    <p class="limits">Limits: one share at a time, from the phone only, and only on supported phones.</p>
+
+    <h3 id="cloud">5. Google Drive or Google Photos: anywhere, through the cloud</h3>
+    <p>Upload from the phone, then download on the Mac. It works even when the two aren't near each other.</p>
+    <p class="limits">Limits: everything goes through Google's servers and counts against your storage (15 GB free, shared with Gmail). Big videos take as long as your upload speed allows.</p>
+
+    <h2>Paid apps</h2>
+    <p>MacDroid shows the phone in Finder over USB or Wi-Fi (Pro is $19.99 a year or $34.99 once). AirDroid works over Wi-Fi or the internet and needs an account ($3.99 a month). Prices are as each company listed them in September 2026. The full side-by-side is on our <a href="compare.html">compare page</a>.</p>
+
+    <section class="ours" id="twoport" aria-labelledby="twoport-h">
+      <h2 id="twoport-h">TwoPort, the one we make</h2>
+      <p>TwoPort is a Mac app and a free Android app. Pair them once by scanning a code. From then on, your whole phone opens in a window on your Mac whenever both are on the same Wi-Fi: every folder, not just photos. Drag files out, drag files in. Plug in a cable and it's faster.</p>
+      <figure>
+        <video controls muted playsinline preload="none" poster="assets/clips/browse-mac.jpg" width="1280" height="832"><source src="assets/clips/browse-mac.mp4" type="video/mp4"></video>
+        <figcaption class="fine">A real recording: an Android phone's folders in TwoPort on a MacBook.</figcaption>
+      </figure>
+      <ul>
+        <li>Back up what's new on the phone in one click, with the original dates.</li>
+        <li>Copy on one, paste on the other.</li>
+        <li>No cloud and no account: files go straight between your devices, encrypted.</li>
+      </ul>
+      <p>Mac with macOS 14 or later, Android 8 or later. Every feature is free for 7 days, then $19 once. No subscription.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/whiterabbit-vibe/twoport-site/releases/download/mac/TwoPort.dmg">Download for Mac</a>
+        <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=app.twoport.android">Get it on Google Play</a>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="./"><img src="assets/app-icon.png" alt="" width="24" height="24" style="width:24px;height:24px">TwoPort</a>
+    <nav aria-label="Footer"><a href="features.html">Features</a><a href="./#pricing">Pricing</a><a href="compare.html">Compare apps</a><a href="android-file-transfer-mac.html">Android File Transfer for Mac</a><a href="requests.html">Feature requests</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="press.html">Press</a></nav>
+    <span>© 2026 TwoPort</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

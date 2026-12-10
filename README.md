@@ -5,6 +5,7 @@ Static pages sharing `assets/site.css` and `assets/site.js`:
 - `index.html`: the landing page. One promise, the demo (real recordings), every feature as a recorded card, price and waitlist in one card, six questions.
 - `features.html`: every feature, grouped, with a line on how each works (moved off the home page in v12).
 - `compare.html`: TwoPort next to AirDrop/Quick Share and the other Android-to-Mac apps, and what they charge.
+- `android-file-transfer-mac.html`: the first answer page (marketing plan §2): one real search answered fully, free ways first, TwoPort as the easy option, dated. Next ones follow the same layout (`.legal.answer`, an Article JSON-LD, a sitemap entry, a footer link only for the most important).
 - `requests.html`: the feature-request board (vote or suggest).
 
 Live at **https://twoport.app**, served by GitHub Pages from the public repo `whiterabbit-vibe/twoport-site` (this repo stays private). To publish: commit, then run `tools/deploy-website.sh`.
