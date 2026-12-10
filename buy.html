@@ -25,7 +25,15 @@
   (function () {
     var q = new URLSearchParams(location.search);
     var test = q.has('test');
-    if (!test && LAUNCH && PRODUCT && !q.has('founder')) { location.replace(LAUNCH); return; }
+    // Which post brought the buyer (twoport.app/?ref=reddit-macapps, kept for the visit by
+    // site.js). It goes on the payment as metadata "ref", so Dodo's payments list shows
+    // which posts sell. Buys from inside the Mac app carry none.
+    var ref = q.get('ref') || '';
+    try { if (!ref) ref = sessionStorage.getItem('twoport.ref') || ''; } catch (e) {}
+    ref = ref.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 32);
+    q.delete('ref');
+    if (!test && LAUNCH && PRODUCT && !q.has('founder')) { location.replace(LAUNCH + (ref ? '?ref=' + ref : '')); return; }
+    if (ref) q.set('metadata_ref', ref);
     q.delete('test');
     q.delete('founder');
     var product = test ? TEST_PRODUCT : PRODUCT;
