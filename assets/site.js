@@ -869,8 +869,8 @@
       email: email, note: document.getElementById('fl-note').value.trim() || null
     }) }).then(function (r) {
       busy(btn, false);
-      if (r.status === 201) confirmed(fl, 'Request received.', [["We'll email a free Pro licence to ", email, ' when TwoPort launches.']], 'Use a different email');
-      else if (r.status === 409) confirmed(fl, 'We already have your request.', [['Your free licence goes to ', email, ' at launch.']], 'Use a different email');
+      if (r.status === 201) confirmed(fl, 'Request received.', [["We'll email your free Pro licence to ", email, '.']], 'Use a different email');
+      else if (r.status === 409) confirmed(fl, 'We already have your request.', [['Your free licence goes to ', email, '.']], 'Use a different email');
       else formSay(msg, "That didn't go through. Check the email and try again.");
     }).catch(function () { busy(btn, false); formSay(msg, "Couldn't reach us just now. Check your connection and try again."); });
   });

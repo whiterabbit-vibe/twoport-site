@@ -2,6 +2,7 @@
 
 > TwoPort is a Mac app and a free Android app that move photos and files between an Android phone and a Mac, over your own Wi-Fi or a USB cable. Your whole phone opens in a Mac window; you can back it up, send files both ways, and copy on one device and paste on the other. Nothing goes through a cloud and there is no account. It is a replacement for Google's Android File Transfer, which Google no longer offers for the Mac.
 
+- Available now: the Mac app is a download from this site, the Android app is on Google Play.
 - Mac: macOS 14 Sonoma or later. Every feature free for 7 days, then $19 once (one licence for up to 3 Macs, free updates for all of TwoPort 1). No subscription.
 - Android: Android 8 or later, free on Google Play.
 - Setup: install both, then scan the code the Mac shows with the phone.
