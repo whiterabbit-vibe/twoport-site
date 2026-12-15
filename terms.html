@@ -20,8 +20,20 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<!-- twoport.app: TwoPort is now Woosh Connect (2026-12-15). A plain link, no automatic redirect. -->
-<div role="note" style="position:relative;z-index:50;background:#0B1220;color:#fff;text-align:center;padding:11px 16px;font:500 15px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif">TwoPort is now <strong>Woosh Connect</strong>. Same app, new name. <a href="https://wooshconnect.com/terms" style="color:#7DD3FC;font-weight:600;text-decoration:underline;white-space:nowrap">Go to wooshconnect.com&nbsp;→</a></div>
+<!-- twoport.app: TwoPort is now Woosh Connect (2026-12-15). A plain link, no automatic redirect. Sticky; the page's own sticky header sits under it. -->
+<style>
+.tpb{position:sticky;top:0;z-index:60;overflow:hidden;background:linear-gradient(90deg,#B91C1C,#E11D48 50%,#B91C1C);color:#fff;text-align:center;padding:10px 16px;font:600 15px/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;box-shadow:0 2px 10px rgba(185,28,28,.35)}
+.tpb::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.38) 50%,transparent 70%);transform:translateX(-100%);animation:tpb-shine 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes tpb-shine{0%{transform:translateX(-100%)}55%,100%{transform:translateX(100%)}}
+.tpb a{display:inline-block;margin-left:10px;padding:3px 12px;border-radius:99px;background:#fff;color:#B91C1C;text-decoration:none;font-weight:700;white-space:nowrap;position:relative;z-index:1}
+.tpb a:hover{background:#FFE4E6}
+.nav{top:calc(var(--tpb,0px) + env(safe-area-inset-top,0px))!important}
+.story-sticky{top:calc(62px + var(--tpb,0px))!important;height:calc(100svh - 62px - var(--tpb,0px))!important}
+html{scroll-padding-top:calc(var(--tpb,0px) + 70px)}
+@media (prefers-reduced-motion:reduce){.tpb::after{animation:none;display:none}}
+</style>
+<div class="tpb" role="note">TwoPort is now <strong>Woosh Connect</strong>. Same app, new name.<a href="https://wooshconnect.com/terms">Go to wooshconnect.com&nbsp;→</a></div>
+<script>(function(){var b=document.querySelector(".tpb");function s(){document.documentElement.style.setProperty("--tpb",b.offsetHeight+"px")}s();if(window.ResizeObserver)new ResizeObserver(s).observe(b);else addEventListener("resize",s)})();</script>
 
 
 <header class="nav">
