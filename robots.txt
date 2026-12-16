@@ -1,6 +1,4 @@
-# twoport.app: every page may be crawled. The checkout, pairing and thank-you
-# pages carry their own noindex, so they stay open here for crawlers to read it.
+# twoport.app is the old name of Woosh Connect (wooshconnect.com). Every page carries
+# noindex so search engines drop it; crawling stays open so they can read that.
 User-agent: *
 Allow: /
-
-Sitemap: https://twoport.app/sitemap.xml
